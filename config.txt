@@ -1,0 +1,28 @@
+# Application Configuration File
+# Lines starting with # are comments and will be ignored
+# Blank lines are also ignored
+
+# Server Configuration
+server_host = localhost
+server_port = 8080
+server_timeout = 30
+
+# Database Configuration
+db_host = 192.168.1.100
+db_port = 5432
+db_name = myapp_db
+db_use_ssl = true
+
+# Application Settings
+app_name = My Application
+app_debug_mode = false
+app_max_connections = 100
+
+# Feature Flags
+feature_enabled = yes
+feature_auto_save = on
+
+# Numeric Settings
+cache_size = 1024
+retry_count = 3
+
